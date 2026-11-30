@@ -8,3 +8,4 @@ echo "=== USO DE LA MEMORIA RAM ==="
 free -h
 echo "=== PROCESSOS AMB MÉS CONSUM DE RAM ==="
 ps aux --sort=-%mem | head -n 6
+echo "=== INFORMACIÓ DE LA MÀQUINA - COL·LABORADOR ==="
