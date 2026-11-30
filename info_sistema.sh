@@ -1,5 +1,6 @@
 #!/bin/bash
-echo "=== INFORMACIÓN DE LA MÁQUINA ==="
+
+echo "=== SISTEMA DEL PROPIETARIO ==="
 hostname
 uname -a
 echo "=== USO DE DISCO DE LA PARTICIÓN ==="
